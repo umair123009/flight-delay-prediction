@@ -4,7 +4,7 @@ An end-to-end, production-grade Machine Learning and Aviation Analytics system d
 
 ---
 
-## 🌟 Key Capabilities & Placement Highlights
+## 🌟 Key Capabilities 
 
 1. **Dual-Market Aviation Simulation (India DGCA & USA FAA)**:
    - **5,000 realistic flight records** covering both US domestic corridors and Indian metro routes.
@@ -141,7 +141,7 @@ docker-compose up --build
 
 ---
 
-## 🎓 Academic Defense & Placement Summary
+## key features
 - **Domain Authenticity**: Strictly enforces FAA and DGCA delay definitions ($\ge 15$ min buffer) across both American and Indian airline corridors.
 - **Explainability**: Solves the "black-box" dilemma using SHAP game-theoretic value attribution.
 - **Live Ingestion**: Overcomes static dataset limitations via live Open-Meteo weather radar feeds.
